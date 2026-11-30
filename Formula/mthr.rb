@@ -1,24 +1,24 @@
 class Mthr < Formula
   desc "Mount Thor customer CLI for registration, API keys, sessions, bare-metal machines, and VM workflows"
   homepage "https://mountthor.com"
-  version "0.3.88"
+  version "0.3.89"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://get.mountthor.com/mthr/v0.3.88/mthr-aarch64-apple-darwin.tar.xz"
-      sha256 "5138531883fb9112e3ea20890d82d59189973322fff65af2ca68091931e63b33"
+      url "https://get.mountthor.com/mthr/v0.3.89/mthr-aarch64-apple-darwin.tar.xz"
+      sha256 "922f659a093c5be4097befcf712622e0bbbfc54a48634e69956b357e13a8276b"
     end
     if Hardware::CPU.intel?
-      url "https://get.mountthor.com/mthr/v0.3.88/mthr-x86_64-apple-darwin.tar.xz"
-      sha256 "3cd36ed2fb0f7345c064bd3b1d5d2392cc0140cf3e64912dde925d24ff100c93"
+      url "https://get.mountthor.com/mthr/v0.3.89/mthr-x86_64-apple-darwin.tar.xz"
+      sha256 "38498696aee3203731aa1136e54b50de60d2a329629491a3ec9400556b7f6575"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://get.mountthor.com/mthr/v0.3.88/mthr-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "56480f8d676707ee711d78f78dae6659ffa585f3c2ec3298e660d9f51e396b11"
+    url "https://get.mountthor.com/mthr/v0.3.89/mthr-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "ade85ee7d8de61b64df9298cedb28a74169e424116f0205e93e9668697af69ea"
   end
   if OS.linux? && Hardware::CPU.arm?
-    url "https://get.mountthor.com/mthr/v0.3.88/mthr-aarch64-unknown-linux-gnu.tar.xz"
-    sha256 "472bfea2ec6d3a733ec365c6b871927d80f019ac7139b7e8e7d1645030aad86b"
+    url "https://get.mountthor.com/mthr/v0.3.89/mthr-aarch64-unknown-linux-gnu.tar.xz"
+    sha256 "ed61bb59d9ae0cafd7579f23e57347175e817fdb79f850b1f092416e30b45de9"
   end
   license "Apache-2.0"
 
